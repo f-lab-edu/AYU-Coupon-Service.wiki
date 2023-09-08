@@ -1,5 +1,16 @@
 ## 🏠 [HOME](https://github.com/f-lab-edu/coupon-api/wiki)
 
+## 주요 기능
+
+## API 명세서
+
+## 기술적 이슈 및 고도화
+
+## 설계
+
+- 인프라 설계
+- ERD 설계
+
 ## 컨밴션
  - [PR 컨밴션](https://github.com/f-lab-edu/coupon-api/wiki/PR-%EC%BB%A8%EB%B0%B4%EC%85%98)
  - [커밋 컨밴션](https://github.com/f-lab-edu/coupon-api/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B0%B4%EC%85%98)
