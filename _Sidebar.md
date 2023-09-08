@@ -1,0 +1,11 @@
+## 🏠 [HOME](https://github.com/f-lab-edu/coupon-api/wiki)
+
+## 컨밴션
+ - [PR 컨밴션](https://github.com/f-lab-edu/coupon-api/wiki/PR-%EC%BB%A8%EB%B0%B4%EC%85%98)
+ - [커밋 컨밴션](https://github.com/f-lab-edu/coupon-api/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B0%B4%EC%85%98)
+ - [브랜치 컨밴션](https://github.com/f-lab-edu/coupon-api/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%BB%A8%EB%B0%B4%EC%85%98)
+
+## 프로젝트 구조
+
+- [매핑 전략](https://github.com/f-lab-edu/coupon-api/wiki/%EB%A7%A4%ED%95%91-%EC%A0%84%EB%9E%B5)
+- [패키지 구조](https://github.com/f-lab-edu/coupon-api/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0)
