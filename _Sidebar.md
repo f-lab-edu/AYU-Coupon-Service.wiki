@@ -1,6 +1,6 @@
 ## 🏠 [HOME](https://github.com/f-lab-edu/coupon-api/wiki)
 
-## 주요 기능
+## [요구 사항](https://github.com/f-lab-edu/coupon-api/wiki/%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD)
 
 ## API 명세서
 
