@@ -2,7 +2,7 @@
 
 ## [요구 사항](https://github.com/f-lab-edu/coupon-api/wiki/%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD)
 
-## API 명세서
+## [API 명세서](https://github.com/f-lab-edu/coupon-api/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C-(%EC%9E%84%EC%8B%9C))
 
 ## 기술적 이슈 및 고도화
 
