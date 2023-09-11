@@ -6,7 +6,7 @@
 
 ## 기술적 이슈 및 고도화
 
-## 설계
+## [설계](https://github.com/f-lab-edu/coupon-project/wiki/%EC%84%A4%EA%B3%84)
 
 - 인프라 설계
 - ERD 설계
