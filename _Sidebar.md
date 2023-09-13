@@ -11,10 +11,10 @@
 - 인프라 설계
 - ERD 설계
 
-## 컨밴션
- - [PR 컨밴션](https://github.com/f-lab-edu/coupon-api/wiki/PR-%EC%BB%A8%EB%B0%B4%EC%85%98)
- - [커밋 컨밴션](https://github.com/f-lab-edu/coupon-api/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B0%B4%EC%85%98)
- - [브랜치 컨밴션](https://github.com/f-lab-edu/coupon-api/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%BB%A8%EB%B0%B4%EC%85%98)
+## [컨밴션](https://github.com/f-lab-edu/AYU-Coupon-Service/wiki/%EC%BB%A8%EB%B0%B4%EC%85%98)
+ - PR 컨밴션
+ - 커밋 컨밴션
+ - 브랜치 컨밴션
 
 ## [프로젝트 구조](https://github.com/f-lab-edu/AYU-Coupon-Service/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
 
