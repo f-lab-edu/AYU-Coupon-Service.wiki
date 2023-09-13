@@ -6,7 +6,7 @@
 
 - [API 명세서](https://github.com/f-lab-edu/AYU-Coupon-Service/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C-(%EC%9E%84%EC%8B%9C))
 - [유스케이스 다이어그램](https://github.com/f-lab-edu/AYU-Coupon-Service/wiki/%EC%9C%A0%EC%8A%A4%EC%BC%80%EC%9D%B4%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
-- [유스케이스 시퀀스 다이어그램](https://github.com/f-lab-edu/AYU-Coupon-Service/wiki/%EA%B2%80%EC%A6%9D-%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+- [유스케이스 시퀀스 다이어그램](https://github.com/f-lab-edu/AYU-Coupon-Service/wiki/%EC%9C%A0%EC%8A%A4%EC%BC%80%EC%9D%B4%EC%8A%A4-%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
 
 ## 기술적 이슈 및 고도화
 
